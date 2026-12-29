@@ -33,4 +33,4 @@ Open `ECommerceApp.sln` in Visual Studio and run the `Store` project.
 
 ## Author
 
-Guilherme Azeredo — [GitHub](https://github.com/azeredo-99) · [LinkedIn](https://www.linkedin.com/in/guilherme-azeredo-a11bb0254/)
+Guilherme Azeredo — [GitHub](https://github.com/azeredo-99) · [LinkedIn](https://www.linkedin.com/in/azered0)
